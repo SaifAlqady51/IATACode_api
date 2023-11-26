@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "dev": "ts-node ./src/index.ts",
+    "build": "node init && tsc",
+    "dev": "node init && ts-node ./src/index.ts",
     "prod": "npm run build && node ./dist/index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "prettier": "prettier --config .prettierrc 'src/**/*.{ts,tsx}' --write"
